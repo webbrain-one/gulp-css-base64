@@ -1,3 +1,5 @@
+
+
 # gulp-css-base64
 
 [![Build Status](http://img.shields.io/travis/zckrs/gulp-css-base64.svg?style=flat)](https://travis-ci.org/zckrs/gulp-css-base64)
@@ -11,7 +13,7 @@ Inspired by [grunt-image-embed](https://github.com/ehynds/grunt-image-embed) and
 ## Features
 
 * Supports local and remote resources.
-* Supports buffer (and stream **WIP**).
+* Supports buffer only. Streams are not supported.
 * [[>]](#optionsbasedir) Ability to define a relative base directory to gulpfile.js. Default is the current directory.
 * [[>]](#optionsmaxweightresource) Ability to specify a weight limit. Default is 32kB which is IE8's limit.
 * [[>]](#optionsextensionsallowed) Ability to filter on file extensions. Default there is no filter.
