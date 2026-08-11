@@ -139,7 +139,7 @@ function encodeResource(img, file, opts, doneCallback) {
     var location = '';
     var binRes = '';
 
-    location = img.charAt(0) === '/' ? (opts.baseDir || '') + img : path.join(path.dirname(file.path), (opts.baseDir || '') + '/' + img);
+    location = img.charAt(0) === '/' ? (opts.baseDir || '') + img : path.join(file.base || process.cwd(), (opts.baseDir || '') + '/' + img);
     location = location.replace(/([?#].*)$/, '');
 
     if (!fs.existsSync(location)) {
